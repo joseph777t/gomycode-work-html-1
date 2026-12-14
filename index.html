@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio Personnel</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #183153;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #24476b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 35px;
+            margin: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #24476b;
+            color: white;
+        }
+
+        input, textarea {
+            display: block;
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #183153;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #183153;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="accueil">
+    <h1>Bienvenue sur mon portfolio</h1>
+    <p>Étudiant passionné par l'informatique et le développement web</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#travail">Travail</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="apropos">
+    <h2>À propos de moi</h2>
+
+    <img src="images/b3bff56d-f29a-403e-93aa-6a2a58568e42.png"
+         alt="image">
+
+    <p>
+        Bonjour ! Je suis un étudiant passionné par
+        l'informatique et les nouvelles technologies.
+        J'aime apprendre la programmation, créer des
+        sites web et développer mes compétences.
+    </p>
+</section>
+
+<section id="travail">
+    <h2>Mes projets</h2>
+
+    <table>
+        <tr>
+            <th>Nom du projet</th>
+            <th>Description</th>
+            <th>Lien</th>
+        </tr>
+
+        <tr>
+            <td>Portfolio personnel</td>
+            <td>Création d'un site web personnel en HTML.</td>
+            <td><a href="#accueil">Voir</a></td>
+        </tr>
+
+        <tr>
+            <td>Projet Git</td>
+            <td>Apprentissage de Git et GitHub.</td>
+            <td><a href="https://github.com/">GitHub</a></td>
+        </tr>
+
+        <tr>
+            <td>Page web</td>
+            <td>Création d'une page web avec HTML et CSS.</td>
+            <td><a href="#apropos">Voir</a></td>
+        </tr>
+    </table>
+</section>
+
+<section id="cv">
+    <h2>Mon CV</h2>
+
+    <p>Téléchargez mon curriculum vitae :</p>
+
+    <a href="resume.pdf" download>
+        Télécharger mon CV
+    </a>
+
+    <h3>mon travail en action</h3>
+
+    <video width="400" controls>
+        <source src="video/work.mp4" type="video/mp4">
+      .
+    </video>
+</section>
+
+<section id="contact">
+    <h2>Contactez-moi</h2>
+
+    <form action="#" method="post">
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom"
+               placeholder="Votre nom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email"
+               placeholder="Votre adresse email" required>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message"
+                  placeholder="Votre message"
+                  rows="5" required></textarea>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Mon Portfolio. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
